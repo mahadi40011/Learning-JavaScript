@@ -1,19 +1,16 @@
-let weight = 100;
-let height = 1.65;
-
-BMI = weight / height ** 2;
-if(BMI < 18.5){
-    console.log('Under Weight');
+function calculateBMI(weight, height) {
+  BMI = weight / height ** 2;
+  if (BMI < 18.5) {
+    return "Under Weight"
+  } else if (BMI < 24.99) {
+    return "Normal"
+  } else if (BMI < 29.99) {
+    return "Overweight"
+  } else if (BMI < 34.99) {
+    return "Obese"
+  } else {
+    return "Extremly Obese"
+  }
 }
-else if(BMI < 24.99){
-    console.log('Normal');
-}
-else if(BMI < 29.99){
-    console.log('Overweight');
-}
-else if(BMI < 34.99){
-    console.log('Obese');
-}
-else{
-    console.log('Extremly Obese');
-}
+const bmi = calculateBMI(100, 1.65);
+console.log(bmi);
